@@ -1,0 +1,36 @@
+[project]
+name = "testgen-evals"
+version = "0.1.0"
+description = "Evaluation harness for LLM-generated test cases: coverage, redundancy, traceability, hallucinated preconditions — with real statistics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ismail" }]
+keywords = ["llm", "evals", "test-generation", "llm-as-judge", "requirements", "quality"]
+dependencies = [
+    "numpy>=1.26",
+    "polars>=1.0",
+    "click>=8.1",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+vertex = ["google-cloud-aiplatform>=1.60"]
+local = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[project.scripts]
+testgen-evals = "testgen_evals.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/testgen_evals"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

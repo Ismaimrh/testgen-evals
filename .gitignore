@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Build / distribution
+dist/
+build/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Eval outputs & local data — NEVER commit real requirements or tests
+eval_out/
+data/
+!tests/fixtures/*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

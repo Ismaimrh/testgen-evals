@@ -1,0 +1,6 @@
+{"id": "REQ-AEB-001", "text": "The system shall apply emergency braking when time-to-collision with a lead vehicle falls below 1.2 seconds at speeds between 10 and 80 km/h."}
+{"id": "REQ-AEB-002", "text": "Pedestrians shall be detected at a minimum range of 40 meters in daylight conditions."}
+{"id": "REQ-AEB-003", "text": "The driver shall be able to override automatic emergency braking at any time via accelerator kick-down."}
+{"id": "REQ-AEB-004", "text": "An acoustic and visual forward collision warning shall be issued at least 0.8 seconds before automatic braking is triggered."}
+{"id": "REQ-AEB-005", "text": "Emergency braking events shall be logged with timestamp, vehicle speed and deceleration profile for later analysis."}
+{"id": "REQ-AEB-006", "text": "The system shall deactivate automatic emergency braking when a trailer is attached and notify the driver."}

@@ -1,0 +1,9 @@
+test_id,label
+TC-101,grounded
+TC-102,grounded
+TC-103,grounded
+TC-104,grounded
+TC-105,hallucinated
+TC-106,grounded
+TC-107,hallucinated
+TC-108,grounded
